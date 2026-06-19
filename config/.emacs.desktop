@@ -1,0 +1,31 @@
+;; -*- mode: emacs-lisp; lexical-binding:t; coding: utf-8-emacs; -*-
+;; --------------------------------------------------------------------------
+;; Desktop File for Emacs
+;; --------------------------------------------------------------------------
+;; Created Fri Jun 19 23:02:07 2026
+;; Desktop file format version 208
+;; Emacs version 30.2
+
+;; Global section:
+(setq desktop-saved-frameset [frameset 1 (27189 19423 875596 607000) (desktop . "208") "trt-ryzen7@trt-arch" nil nil ((((minibuffer . t) (undecorated) (override-redirect) (font . "-UKWN-Adwaita Mono-regular-normal-normal-*-13-*-*-*-m-0-iso10646-1") (border-width . 0) (internal-border-width . 0) (child-frame-border-width) (right-divider-width . 0) (bottom-divider-width . 0) (vertical-scroll-bars) (horizontal-scroll-bars) (foreground-color . "#F66E25") (background-color . "#000000") (mouse-color . "black") (border-color . "black") (screen-gamma) (line-spacing) (left-fringe . 10) (right-fringe . 10) (no-special-glyphs) (scroll-bar-foreground) (scroll-bar-background) (menu-bar-lines . 0) (tab-bar-lines . 0) (tool-bar-lines . 0) (title) (wait-for-wm . t) (tool-bar-position . top) (inhibit-double-buffering) (icon-type . t) (auto-raise) (auto-lower) (cursor-type . box) (scroll-bar-width . 16) (scroll-bar-height . 16) (alpha) (alpha-background) (no-focus-on-map) (no-accept-focus) (fullscreen . maximized) (visibility . t) (use-frame-synchronization) (skip-taskbar) (z-group) (display-type . color) (background-mode . dark) (cursor-color . "ivory4") (font-parameter) (sticky) (shaded) (environment) (last-focus-update . t) (dnd-root-window-position) (frameset--id . "C889-0B0C-B2F5-BC6E") (frameset--mini t . t) (height . 68) (width . 77) (modeline . t) (unsplittable) (left . 1280) (top . 1114) (icon-name) (display . ":0") (explicit-name)) ((min-height . 4) (min-width . 10) (min-height-ignore . 3) (min-width-ignore . 5) (min-height-safe . 1) (min-width-safe . 2) (min-pixel-height . 68) (min-pixel-width . 80) (min-pixel-height-ignore . 51) (min-pixel-width-ignore . 40) (min-pixel-height-safe . 17) (min-pixel-width-safe . 16)) leaf (pixel-width . 636) (pixel-height . 1145) (total-width . 79) (total-height . 67) (normal-height . 1.0) (normal-width . 1.0) (buffer "settings.py" (selected . t) (hscroll . 0) (fringes 10 10 nil nil) (margins nil) (scroll-bars nil 0 t nil 0 t nil) (vscroll . 0) (dedicated) (point . 2844) (start . 2064)) (prev-buffers ("*scratch*" 1 147))))])
+(setq desktop-missing-file-warning nil)
+(setq tags-file-name nil)
+(setq tags-table-list nil)
+(setq search-ring nil)
+(setq regexp-search-ring nil)
+(setq register-alist nil)
+(setq file-name-history '("~/Iniad/soft_ex/lecture11/django-test-exercise/config/" "~/Iniad/soft_ex/lecture11/django-test-exercise/config/settings.py" "~/Dev/GeeKEN-Gate/.git/MERGE_MSG" "~/Dev/GeeKEN-Gate/.env.smoke" "~/GeeKEN/GeeK-en-English/Grammer/slides/02-SentenceParrern-Part1.md" "~/GeeKEN/GeeK-en-English/Grammer/slides/03-SentencePattern-Part2.md" "~/Articles/org/building-ox-hub.org" "~/Intern26/MicroPost-26/backend/src/sessions/session-auth.guard.ts" "~/Intern26/MicroPost-26/backend/src/sessions/sessions.controller.spec.ts" "~/Intern26/MicroPost-26/backend/src/microposts/microposts.controller.ts" "~/Iniad/ux-ex/vite.config.ts" "~/Iniad/ux-ex/src/index.css" "~/Intern26/MicroPost-26/backend/src/microposts/microposts.service.spec.ts" "~/Dev/ox-hub/ox-hub.el" "~/Downloads/AI学習教材.md" "~/Iniad/soft_ex/lecture07/git-flow-test/index.html" "~/Articles/org/test-the-function.org" "~/Iniad/ux-ex/src/App.tsx" "~/Iniad/ux-ex/src/main.tsx" "~/Intern26/MicroPost-26/backend/src/microposts/microposts.service.ts" "~/Intern26/MicroPost-26/backend/src/users/users.controller.ts" "~/Intern26/MicroPost-26/backend/src/users/users.validation.spec.ts"))
+
+;; Buffer section -- buffers listed in same order as in buffer list:
+(desktop-create-buffer 208
+  "/home/trt-ryzen7/Iniad/soft_ex/lecture11/django-test-exercise/config/settings.py"
+  "settings.py"
+  'python-mode
+  '(eldoc-mode flymake-mode font-lock-mode display-line-numbers-mode tab-line-mode nskk-mode corfu-mode apheleia-mode diff-hl-mode)
+  2844
+  '(nil nil)
+  nil
+  nil
+  '((tab-width . 8) (indent-tabs-mode) (buffer-display-time 27189 19423 43692 522000) (buffer-file-coding-system . undecided-unix))
+  '((mark-ring nil)))
+
